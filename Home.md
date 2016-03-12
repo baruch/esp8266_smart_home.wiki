@@ -1,5 +1,10 @@
 Welcome to the esp8266_smart_home wiki!
 
+# Docs
+
+* https://nodemcu.readthedocs.org/en/dev/
+* http://www.electrodragon.com/w/ESP-12F_ESP8266_Wifi_Board
+
 ## ESP12 Pins
 
 * http://esp8266.co.uk/tutorials/introduction-to-the-gpio-api/
