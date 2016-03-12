@@ -33,3 +33,8 @@ Welcome to the esp8266_smart_home wiki!
 ## Troubleshooting
 
 * http://internetofhomethings.com/homethings/?p=396 -- recovering from resets
+
+## Programming
+
+* https://www.tindie.com/products/AprilBrother/usb-to-uart-converter-that-support-esp8266/
+* https://github.com/AprilBrother/TinyEsp/blob/master/schematic/tinyesp.pdf
